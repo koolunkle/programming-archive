@@ -41,7 +41,7 @@
 | Kotlin | [jungdaeri-kotlin-basics](languages/kotlin/courses/jungdaeri-kotlin-basics) | 강의 | 인프런 - 개발하는 정대리 코틀린 기초 문법 | 클래스, 제네릭, 컬렉션 함수, 스코프 함수 등 기초 문법 |
 | Dart | [jungdaeri-dart-basics](languages/dart/courses/jungdaeri-dart-basics) | 강의 | 인프런 - 개발하는 정대리 다트 기초 문법 | 컬렉션, Null Safety, Record, Future, Stream 등 기초 문법 |
 | Dart | [codefactory-dart-crash-course](languages/dart/courses/codefactory-dart-crash-course) | 강의 | 인프런 - [코드팩토리] [입문] Dart 언어 4시간만에 완전정복 | 기초 문법, 객체지향, 함수형, 비동기 프로그래밍, Dart 3 신규 기능 |
-| TypeScript | [typescript-basics-to-type-design](languages/typescript/courses/typescript-basics-to-type-design) | 실습 | - | 타입 기초부터 제네릭, 타입 좁히기, 유틸리티 타입까지 섹션 1~12 |
+| TypeScript | [typescript-basics-to-type-design](languages/typescript/courses/typescript-basics-to-type-design) | 강의 | 인프런 - 무료로 시작하는 타입스크립트: 기초부터 타입 설계까지 | 타입 기초부터 제네릭, 타입 좁히기, 유틸리티 타입까지 섹션 1~12 |
 
 ### Computer Science & DevOps
 
@@ -52,4 +52,4 @@
 | Database | [practical-sql-with-postgresql](cs/database/books/practical-sql-with-postgresql) | 도서 | Practical SQL with PostgreSQL | 데이터 조회/수정, 프로시저, 데이터 모델링과 ERD, Python/R 연동 |
 | Database | [seafood-management](cs/database/training/mirae-it-campus/seafood-management) | 교육 | 미래IT캠퍼스 | Java, MySQL 기반 수산물 관리 프로그램 |
 | Linux | [nodejs-backend-developer](cs/linux/books/nodejs-backend-developer) | 도서 | Node.js 백엔드 개발자 되기 | 파일·디렉터리, 네트워크, 검색, 프로세스 관리 등 꼭 알아야 하는 리눅스 명령어 21개 |
-| Docker | [learn-docker](cs/docker/courses/inflearn/learn-docker) | 강의 | 인프런 | Docker CLI, Dockerfile, Docker Compose 실습 |
+| Docker | [learn-docker](cs/docker/courses/inflearn/learn-docker) | 강의 | 인프런 - 실리콘밸리 엔지니어와 함께하는 Docker | Docker CLI, Dockerfile, Docker Compose 실습 |
