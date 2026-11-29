@@ -20,6 +20,7 @@
 ![Database](https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=databricks&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-00599C?style=flat-square&logo=wi-fi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## Repository Structure
 
@@ -50,4 +51,5 @@
 | Database | [seafood-management](cs/database/training/mirae-it-campus/seafood-management) | 교육 | 미래IT캠퍼스 | Java, MySQL 기반 수산물 관리 프로그램 |
 | Network | [tcp-socket-chat](cs/network/training/mirae-it-campus/tcp-socket-chat) | 교육 | 미래IT캠퍼스 | Java TCP 소켓 기반 채팅 클라이언트/서버 |
 | Docker | [learn-docker](cs/docker/courses/inflearn/learn-docker) | 강의 | 인프런 | Docker CLI, Dockerfile, Docker Compose 실습 |
+| Linux | [nodejs-backend-developer](cs/linux/books/nodejs-backend-developer) | 도서 | Node.js 백엔드 개발자 되기 | 파일·디렉터리, 네트워크, 검색, 프로세스 관리 등 꼭 알아야 하는 리눅스 명령어 21개 |
 | Fundamentals | [17-practical-dev-skills](cs/fundamentals/books/17-practical-dev-skills) | 도서 | 학교에서 알려주지 않는 17가지 실무 개발 기술 | 문자열 인코딩, 시간, UUID, 해시, JSON/YAML/XML, Protobuf, Base64, HTTP, REST, OAuth 등 실무 기술과 Python 예제 |
